@@ -1,0 +1,25 @@
+# Core
+Django==5.2.14
+djangorestframework==3.17.1
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+django-filter==25.2
+django-environ==0.13.0
+
+# Realtime
+channels[daphne]==4.3.2
+
+# Media / parsing
+Pillow==12.2.0
+lxml==6.1.1
+ebooklib==0.20
+markdown==3.10.2
+bleach==6.3.0
+
+# Production (optional — install when deploying)
+# psycopg[binary]==3.2.*
+# channels-redis==4.2.*
+# celery[redis]==5.4.*
+# gunicorn==23.*
+# django-storages[s3]==1.14.*
+# sentry-sdk==2.*
